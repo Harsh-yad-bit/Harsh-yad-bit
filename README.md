@@ -59,14 +59,17 @@ const developer = {
   name: "Harsh Yadav",
   handle: "Harsh-yad-bit",
   degree: "B.Tech CSE @ MSIT (GGSIPU)",
+
   focus: [
-    "Full-Stack Web",
-    "Backend & Auth",
-    "AI / GenAI",
+    "Full-Stack Engineering",
+    "Backend Systems",
+    "Artificial Intelligence",
+    "Generative AI",
   ],
-  learning: ["TypeScript", "Drizzle ORM", "Three.js"],
-  motto: "Learning by building real projects.",
+
+  motto: "Building intelligent systems. Engineering what's next.",
 };
+
 ```
 
     </td>
