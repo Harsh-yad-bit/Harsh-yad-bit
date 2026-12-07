@@ -84,16 +84,16 @@ const developer = {
       <p>
         <img src="https://skillicons.dev/icons?i=c,cpp,js,ts,py&theme=dark" alt="Languages" />
       </p>
-      <sub><code>C</code> • <code>C++</code> • <code>JavaScript</code> • <code>TypeScript</code> <em>(actively learning)</em> • <code>Python</code></sub>
+      <sub><code>C</code> • <code>C++</code> • <code>JavaScript</code> • <code>TypeScript</code> • <code>Python</code></sub>
     </td>
     <td width="50%" valign="top">
       <h3>Frontend</h3>
       <p>
-        <img src="https://skillicons.dev/icons?i=html,css,react,vite,nextjs,tailwind,threejs&theme=dark" alt="Frontend" />
+        <img src="https://skillicons.dev/icons?i=html,css,react,vite,nextjs,tailwind&theme=dark" alt="Frontend" />
         <br/>
         <img src="https://img.shields.io/badge/GSAP-0D1117?style=for-the-badge&logo=greensock&logoColor=88CE02" alt="GSAP" />
       </p>
-      <sub><code>HTML5</code> • <code>CSS3</code> • <code>React</code> • <code>Vite</code> • <code>GSAP</code> • <code>Next.js</code> • <code>Tailwind</code> • <code>Three.js</code> <em>(exploring)</em></sub>
+      <sub><code>HTML5</code> • <code>CSS3</code> • <code>React</code> • <code>Vite</code> • <code>GSAP</code> • <code>Next.js</code> • <code>Tailwind</code></sub>
     </td>
   </tr>
   <tr>
@@ -116,7 +116,7 @@ const developer = {
         <img src="https://img.shields.io/badge/Mongoose-0D1117?style=for-the-badge&logo=mongoose&logoColor=880000" alt="Mongoose" />
         <img src="https://img.shields.io/badge/Drizzle_ORM-0D1117?style=for-the-badge&logo=drizzle&logoColor=C5F74F" alt="Drizzle ORM" />
       </p>
-      <sub><code>MongoDB</code> • <code>Mongoose</code> • <code>PostgreSQL</code> <em>(learning)</em> • <code>Drizzle ORM</code> <em>(learning)</em> • <code>Git</code> • <code>GitHub</code> • <code>Postman</code> • <code>Docker</code></sub>
+      <sub><code>MongoDB</code> • <code>Mongoose</code> • <code>PostgreSQL</code> • <code>Drizzle ORM</code> • <code>Git</code> • <code>GitHub</code> • <code>Postman</code> • <code>Docker</code></sub>
     </td>
   </tr>
 </table>
